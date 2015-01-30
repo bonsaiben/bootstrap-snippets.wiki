@@ -55,6 +55,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 
 ## Bootstrap CDN
 
+
 `bootstrapcdn`
 
 ```html
@@ -68,7 +69,9 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.2/js/bootstrap.min.js"></script>
 ```
 
+
 ## Basic template
+
 
 `basictemplate`
 
@@ -102,9 +105,12 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </html>
 ```
 
+
 # CSS
 
+
 ## HTML5 doctype
+
 
 `html5`
 
@@ -115,7 +121,9 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </html>
 ```
 
+
 ## Mobile first
+
 
 `viewport`
 
@@ -123,13 +131,16 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 <meta name="viewport" content="width=device-width, initial-scale=1">
 ```
 
+
 `viewportnozoom`
 
 ```html
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
 ```
 
+
 ## Containers
+
 
 `container`
 
@@ -139,6 +150,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </div>
 ```
 
+
 `containerfluid`
 
 ```html
@@ -147,7 +159,9 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </div>
 ```
 
+
 ## Grid system
+
 
 `row`
 
@@ -156,6 +170,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
   ...
 </div>
 ```
+
 
 `colxs`, `colsm`, `colmd`, `collg`
 
@@ -183,6 +198,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </div>
 ```
 
+
 `colxsoffset`, `colsmoffset`, `colmdoffset`, `collgoffset`
 
 ```html
@@ -208,6 +224,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
   ...
 </div>
 ```
+
 
 `colxspush`, `colsmpush`, `colmdpush`, `collgpush`
 
@@ -235,6 +252,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </div>
 ```
 
+
 `colxspull`, `colsmpull`, `colmdpull`, `collgpull`
 
 ```html
@@ -261,80 +279,63 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </div>
 ```
 
+
 ## Typography
 
-`h1`
+
+`h1`, `h2`, `h3`, `h4`, `h5`, `h6`
 
 ```html
 <h1>...</h1>
 ```
 
-`h2`
-
 ```html
 <h2>...</h2>
 ```
-
-`h3`
 
 ```html
 <h3>...</h3>
 ```
 
-`h4`
-
 ```html
 <h4>...</h4>
 ```
 
-`h5`
-
 ```html
 <h5>...</h5>
 ```
-
-`h6`
 
 ```html
 <h6>...</h6>
 ```
 
 
-`h1small`
+`h1small`, `h2small`, `h3small`, `h4small`, `h5small`, `h6small`
 
 ```html
 <h1>... <small>...</small></h1>
 ```
 
-`h2small`
-
 ```html
 <h2>... <small>...</small></h2>
 ```
-
-`h3small`
 
 ```html
 <h3>... <small>...</small></h3>
 ```
 
-`h4small`
-
 ```html
 <h4>... <small>...</small></h4>
 ```
-
-`h5small`
 
 ```html
 <h5>... <small>...</small></h5>
 ```
 
-`h6small`
-
 ```html
 <h6>... <small>...</small></h6>
 ```
+
 
 `p`
 
@@ -342,11 +343,13 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 <p>...</p>
 ```
 
+
 `lead`
 
 ```html
 <p class="lead">...</p>
 ```
+
 
 `mark`
 
@@ -354,11 +357,13 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 <mark>...</mark>
 ```
 
+
 `del`
 
 ```html
 <del>...</del>
 ```
+
 
 `s`
 
@@ -366,11 +371,13 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 <s>...</s>
 ```
 
+
 `ins`
 
 ```html
 <ins>...</ins>
 ```
+
 
 `u`
 
@@ -378,11 +385,13 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 <u>...</u>
 ```
 
+
 `small`
 
 ```html
 <small>...</small>
 ```
+
 
 `strong`
 
@@ -390,35 +399,35 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 <strong>...</strong>
 ```
 
+
 `em`
 
 ```html
 <em>...</em>
 ```
 
-`textleft`
+
+`textleft`, `textcenter`, `textright`
 
 ```html
 <p class="text-left">...</p>
 ```
 
-`textcenter`
-
 ```html
 <p class="text-center">...</p>
 ```
 
-`textright`
-
 ```html
 <p class="text-right">...</p>
 ```
+
 
 `textjustify`
 
 ```html
 <p class="text-justify">...</p>
 ```
+
 
 `textnowrap`
 
@@ -427,23 +436,20 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 ```
 
 
-`textlowercase`
+`textlowercase`, `textuppercase`, `textcapitalize`
 
 ```html
 <p class="text-lowercase">...</p>
 ```
 
-`textuppercase`
-
 ```html
 <p class="text-uppercase">...</p>
 ```
 
-`textcapitalize`
-
 ```html
 <p class="text-capitalize">...</p>
 ```
+
 
 `abbr`
 
@@ -457,6 +463,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 ```html
 <abbr title="..." class="initialism">...</abbr>
 ```
+
 
 `address`
 
@@ -474,6 +481,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </address>
 ```
 
+
 `blockquote`
 
 ```html
@@ -481,6 +489,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
   <p>...</p>
 </blockquote>
 ```
+
 
 `blockquotesource`
 
@@ -491,6 +500,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </blockquote>
 ```
 
+
 `blockquotereverse`
 
 ```html
@@ -498,6 +508,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
   ...
 </blockquote>
 ```
+
 
 `ul`
 
@@ -507,6 +518,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </ul>
 ```
 
+
 `ol`
 
 ```html
@@ -514,6 +526,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
   <li>...</li>
 </ol>
 ```
+
 
 `listunstyled`
 
@@ -523,6 +536,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </ul>
 ```
 
+
 `listinline`
 
 ```html
@@ -530,6 +544,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
   <li>...</li>
 </ul>
 ```
+
 
 `dl`
 
@@ -539,6 +554,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
   <dd>...</dd>
 </dl>
 ```
+
 
 `dlhorizontal`
 
@@ -552,11 +568,13 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 
 ## Code
 
+
 `code`
 
 ```html
 <code>...</code>
 ```
+
 
 `kbd`
 
@@ -564,11 +582,13 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 <kbd>...</kbd>
 ```
 
+
 `pre`
 
 ```html
 <pre>...</pre>
 ```
+
 
 `var`
 
@@ -586,6 +606,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 
 ## Tables
 
+
 `table`
 
 ```html
@@ -593,6 +614,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
   ...
 </table>
 ```
+
 
 `tablestriped`
 
@@ -602,6 +624,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </table>
 ```
 
+
 `tablebordered`
 
 ```html
@@ -610,6 +633,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </table>
 ```
 
+
 `tablehover`
 
 ```html
@@ -617,6 +641,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
   ...
 </table>
 ```
+
 
 `tablecondensed`
 
@@ -627,97 +652,74 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 ```
 
 
-`tractive`
+`tractive`, `trsuccess`, `trwarning`, `trdanger`, `trinfo`
 
 ```html
 <tr class="active">...</tr>
 ```
 
-`trsuccess`
-
 ```html
 <tr class="success">...</tr>
 ```
-
-`trwarning`
 
 ```html
 <tr class="warning">...</tr>
 ```
 
-`trdanger`
-
 ```html
 <tr class="danger">...</tr>
 ```
-
-`trinfo`
 
 ```html
 <tr class="info">...</tr>
 ```
 
 
-`tdactive`
+`tdactive`, `tdsuccess`, `tdwarning`, `tddanger`, `tdinfo`
 
 ```html
 <td class="active">...</td>
 ```
 
-`tdsuccess`
-
 ```html
 <td class="success">...</td>
 ```
-
-`tdwarning`
 
 ```html
 <td class="warning">...</td>
 ```
 
-`tddanger`
-
 ```html
 <td class="danger">...</td>
 ```
-
-`tdinfo`
 
 ```html
 <td class="info">...</td>
 ```
 
 
-`thactive`
+`thactive`, `thsuccess`, `thwarning`, `thdanger`, `thinfo`
 
 ```html
 <th class="active">...</th>
 ```
 
-`thsuccess`
-
 ```html
 <th class="success">...</th>
 ```
-
-`thwarning`
 
 ```html
 <th class="warning">...</th>
 ```
 
-`thdanger`
-
 ```html
 <th class="danger">...</th>
 ```
 
-`thinfo`
-
 ```html
 <th class="info">...</th>
 ```
+
 
 `tableresponsive`
 
@@ -758,6 +760,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </form>
 ```
 
+
 `forminline`
 
 ```html
@@ -778,6 +781,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
   <button type="submit" class="btn btn-default">Sign in</button>
 </form>
 ```
+
 
 `formhorizontal`
 
@@ -812,17 +816,20 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </form>
 ```
 
+
 `input`
 
 ```html
 <input type="text" class="form-control" placeholder="Text input">
 ```
 
+
 `textarea`
 
 ```html
 <textarea class="form-control" rows="3"></textarea>
 ```
+
 
 `checkbox`
 
@@ -840,6 +847,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
   </label>
 </div>
 ```
+
 
 `radio`
 
@@ -864,6 +872,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </div>
 ```
 
+
 `checkboxinline`
 
 ```html
@@ -877,6 +886,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
   <input type="checkbox" id="inlineCheckbox3" value="option3"> 3
 </label>
 ```
+
 
 `radioinline`
 
@@ -892,6 +902,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </label>
 ```
 
+
 `select`
 
 ```html
@@ -903,6 +914,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
   <option>5</option>
 </select>
 ```
+
 
 `selectmultiple`
 
@@ -916,6 +928,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </select>
 ```
 
+
 `formcontrolstatic`
 
 ```html
@@ -927,11 +940,13 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </div>
 ```
 
+
 `inputdisabled`
 
 ```html
 <input class="form-control" id="disabledInput" type="text" placeholder="Disabled input here..." disabled>
 ```
+
 
 `fieldsetdisabled`
 
@@ -956,13 +971,15 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </fieldset>
 ```
 
+
 `inputreadonly`
 
 ```html
 <input class="form-control" type="text" placeholder="Readonly input here…" readonly>
 ```
 
-`formgrouphassuccess`
+
+`formgrouphassuccess`, `formgrouphaswarning`, `formgrouphaserror`
 
 ```html
 <div class="form-group has-success">
@@ -971,16 +988,12 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </div>
 ```
 
-`formgrouphaswarning`
-
 ```html
 <div class="form-group has-warning">
   <label class="control-label" for="inputWarning1">Input with warning</label>
   <input type="text" class="form-control" id="inputWarning1">
 </div>
 ```
-
-`formgrouphaserror`
 
 ```html
 <div class="form-group has-error">
@@ -989,7 +1002,8 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </div>
 ```
 
-`checkboxhassuccess`
+
+`checkboxhassuccess`, `checkboxhaswarning`, `checkboxhaserror`
 
 ```html
 <div class="has-success">
@@ -1002,8 +1016,6 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </div>
 ```
 
-`checkboxhaswarning`
-
 ```html
 <div class="has-warning">
   <div class="checkbox">
@@ -1014,8 +1026,6 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
   </div>
 </div>
 ```
-
-`checkboxhaserror`
 
 ```html
 <div class="has-error">
@@ -1043,31 +1053,30 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </div>
 ```
 
-`inputlg`
+
+`inputlg`, `inputsm`
 
 ```html
 <input class="form-control input-lg" type="text" placeholder=".input-lg">
 ```
 
-`inputsm`
-
 ```html
 <input class="form-control input-sm" type="text" placeholder=".input-sm">
 ```
 
-`selectlg`
+
+`selectlg`, `selectsm`
 
 ```html
 <select class="form-control input-lg">...</select>
 ```
 
-`selectsm`
-
 ```html
 <select class="form-control input-sm">...</select>
 ```
 
-`formgrouplg`
+
+`formgrouplg`, `formgroupsm`
 
 ```html
 <div class="form-group form-group-lg">
@@ -1078,8 +1087,6 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </div>
 ```
 
-`formgroupsm`
-
 ```html
 <div class="form-group form-group-sm">
   <label class="col-sm-2 control-label" for="formGroupInputSmall">Small label</label>
@@ -1088,6 +1095,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
   </div>
 </div>
 ```
+
 
 `inputhelpblock`
 
