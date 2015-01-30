@@ -1517,13 +1517,16 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 
 ## Glyphicons
 
+
 `glyphicon`
 
 ```html
 <span class="glyphicon glyphicon-..." aria-hidden="true"></span>
 ```
 
+
 ## Dropdowns
+
 
 `dropdown`
 
@@ -1542,6 +1545,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </div>
 ```
 
+
 `dropdownmenuright`
 
 ```html
@@ -1550,11 +1554,13 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </ul>
 ```
 
+
 `dropdownheader`
 
 ```html
 <li role="presentation" class="dropdown-header">...</li>
 ```
+
 
 `divider`
 
@@ -1562,15 +1568,18 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 <li role="presentation" class="divider"></li>
 ```
 
+
 `lidisabled`
 
 ```html
 <li role="presentation" class="disabled"><a role="menuitem" tabindex="-1" href="#">...</a></li>
 ```
 
+
 ## Button groups
 
-`btngroup`
+
+`btngroup`, `abtngroup`
 
 ```html
 <div class="btn-group" role="group" aria-label="...">
@@ -1580,8 +1589,6 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </div>
 ```
 
-`abtngroup`
-
 ```html
 <div class="btn-group" role="group" aria-label="...">
   <a class="btn btn-default" href="#" role="button">Left</a>
@@ -1589,6 +1596,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
   <a class="btn btn-default" href="#" role="button">Right</a>
 </div>
 ```
+
 
 `btntoolbar`
 
@@ -1600,23 +1608,21 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </div>
 ```
 
-`btngrouplg`
+
+`btngrouplg`, `btngroupsm`, `btngroupxs`
 
 ```html
 <div class="btn-group btn-group-lg" role="group" aria-label="...">...</div>
 ```
 
-`btngroupsm`
-
 ```html
 <div class="btn-group btn-group-sm" role="group" aria-label="...">...</div>
 ```
 
-`btngroupxs`
-
 ```html
 <div class="btn-group btn-group-xs" role="group" aria-label="...">...</div>
 ```
+
 
 `btngroupvertical`
 
@@ -1626,7 +1632,8 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </div>
 ```
 
-`btngroupjustified`
+
+`btngroupjustified`, `abtngroupjustified`
 
 ```html
 <div class="btn-group btn-group-justified" role="group" aria-label="...">
@@ -1642,8 +1649,6 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </div>
 ```
 
-`abtngroupjustified`
-
 ```html
 <div class="btn-group btn-group-justified" role="group" aria-label="...">
   <a class="btn btn-default" href="#" role="button">Left</a>
@@ -1652,7 +1657,9 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </div>
 ```
 
+
 ## Button dropdowns
+
 
 `btndropdown`
 
@@ -1670,6 +1677,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
   </ul>
 </div>
 ```
+
 
 `btndropdownsplit`
 
@@ -1690,6 +1698,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </div>
 ```
 
+
 `btndropup`
 
 ```html
@@ -1705,7 +1714,9 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </div>
 ```
 
+
 ## Input groups
+
 
 `inputgroup`
 
@@ -1717,7 +1728,8 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </div>
 ```
 
-`inputgrouplg`
+
+`inputgrouplg`, `inputgroupsm`
 
 ```html
 <div class="input-group input-group-lg">
@@ -1726,14 +1738,13 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </div>
 ```
 
-`inputgroupsm`
-
 ```html
 <div class="input-group input-group-sm">
   <span class="input-group-addon" id="sizing-addon3">@</span>
   <input type="text" class="form-control" placeholder="Username" aria-describedby="sizing-addon3">
 </div>
 ```
+
 
 `inputgroupcheckbox`
 
@@ -1746,6 +1757,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </div>
 ```
 
+
 `inputgroupradio`
 
 ```html
@@ -1757,6 +1769,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </div>
 ```
 
+
 `inputgroupbtn`
 
 ```html
@@ -1767,6 +1780,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
   </span>
 </div>
 ```
+
 
 `inputgroupbtndropdown`
 
@@ -1786,6 +1800,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </div>
 ```
 
+
 `inputgroupbtndropdownsplit`
 
 ```html
@@ -1800,7 +1815,8 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 
 ## Navs
 
-`navtabs`
+
+`navtabs`, `navpills`
 
 ```html
 <ul class="nav nav-tabs">
@@ -1810,8 +1826,6 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </ul>
 ```
 
-`navpills`
-
 ```html
 <ul class="nav nav-pills">
   <li role="presentation" class="active"><a href="#">Home</a></li>
@@ -1819,6 +1833,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
   <li role="presentation"><a href="#">Messages</a></li>
 </ul>
 ```
+
 
 `navpillsstacked`
 
@@ -1828,7 +1843,8 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </ul>
 ```
 
-`navtabsjustified`
+
+`navtabsjustified`, `navpillsjustified`
 
 ```html
 <ul class="nav nav-tabs nav-justified">
@@ -1836,15 +1852,14 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </ul>
 ```
 
-`navpillsjustified`
-
 ```html
 <ul class="nav nav-pills nav-justified">
   ...
 </ul>
 ```
 
-`navtabsdropdown`
+
+`navtabsdropdown`, `navpillsdropdown`
 
 ```html
 <ul class="nav nav-tabs">
@@ -1860,8 +1875,6 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
   ...
 </ul>
 ```
-
-`navpillsdropdown`
 
 ```html
 <ul class="nav nav-pills">
@@ -1940,6 +1953,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </nav>
 ```
 
+
 `navbarform`
 
 ```html
@@ -1951,11 +1965,13 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </form>
 ```
 
+
 `navbarbtn`
 
 ```html
 <button type="button" class="btn btn-default navbar-btn">Sign in</button>
 ```
+
 
 `navbartext`
 
@@ -1963,13 +1979,15 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 <p class="navbar-text">Signed in as Mark Otto</p>
 ```
 
+
 `navbarlink`
 
 ```html
 <a href="#" class="navbar-link">Mark Otto</a>
 ```
 
-`navbarfixedtop`
+
+`navbarfixedtop`, `navbarfixedbottom`
 
 ```html
 <nav class="navbar navbar-default navbar-fixed-top">
@@ -1979,8 +1997,6 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </nav>
 ```
 
-`navbarfixedbottom`
-
 ```html
 <nav class="navbar navbar-default navbar-fixed-bottom">
   <div class="container">
@@ -1988,6 +2004,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
   </div>
 </nav>
 ```
+
 
 `navbarstatictop`
 
@@ -1998,6 +2015,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
   </div>
 </nav>
 ```
+
 
 `navbarinverse`
 
@@ -2011,6 +2029,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 
 ## Breadcrumbs
 
+
 `breadcrumb`
 
 ```html
@@ -2023,6 +2042,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 
 
 ## Pagination
+
 
 `pagination`
 
@@ -2048,17 +2068,17 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </nav>
 ```
 
-`paginationlg`
+
+`paginationlg`, `paginationsm`
 
 ```html
 <nav><ul class="pagination pagination-lg">...</ul></nav>
 ```
 
-`paginationsm`
-
 ```html
 <nav><ul class="pagination pagination-sm">...</ul></nav>
 ```
+
 
 `pager`
 
@@ -2070,6 +2090,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
   </ul>
 </nav>
 ```
+
 
 `pageraligned`
 
@@ -2085,43 +2106,35 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 
 ## Labels
 
+
 `label`
 
 ```html
 <span class="label label-default">Default</span>
 ```
 
-`labeldefault`
+
+`labeldefault`, `labelprimary`, `labelsuccess`, `labelinfo`, `labelwarning`, `labeldanger`
 
 ```html
 <span class="label label-default">Default</span>
 ```
 
-`labelprimary`
-
 ```html
 <span class="label label-primary">Primary</span>
 ```
-
-`labelsuccess`
 
 ```html
 <span class="label label-success">Success</span>
 ```
 
-`labelinfo`
-
 ```html
 <span class="label label-info">Info</span>
 ```
 
-`labelwarning`
-
 ```html
 <span class="label label-warning">Warning</span>
 ```
-
-`labeldanger`
 
 ```html
 <span class="label label-danger">Danger</span>
@@ -2130,11 +2143,13 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 
 ## Badges
 
+
 `badge`
 
 ```html
 <a href="#">Inbox <span class="badge">42</span></a>
 ```
+
 
 `badgebtn`
 
@@ -2143,6 +2158,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
   Messages <span class="badge">4</span>
 </button>
 ```
+
 
 `badgenav`
 
@@ -2154,7 +2170,9 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </ul>
 ```
 
+
 ## Jumbotron
+
 
 `jumbotron`
 
@@ -2165,6 +2183,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
   <p><a class="btn btn-primary btn-lg" href="#" role="button">Learn more</a></p>
 </div>
 ```
+
 
 `jumbotroncontainer`
 
@@ -2179,6 +2198,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 
 ## Page header
 
+
 `pageheader`
 
 ```html
@@ -2190,6 +2210,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 
 ## Thumbnails
 
+
 `thumbnail`
 
 ```html
@@ -2197,6 +2218,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
   <img src="..." alt="...">
 </a>
 ```
+
 
 `thumbnailcontent`
 
@@ -2214,35 +2236,32 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 
 ## Alerts
 
+
 `alert`
 
 ```html
 <div class="alert alert-success" role="alert">...</div>
 ```
 
-`alertsuccess`
+
+`alertsuccess`, `alertinfo`, `alertwarning`, `alertdanger`
 
 ```html
 <div class="alert alert-success" role="alert">...</div>
 ```
 
-`alertinfo`
-
 ```html
 <div class="alert alert-info" role="alert">...</div>
 ```
-
-`alertwarning`
 
 ```html
 <div class="alert alert-warning" role="alert">...</div>
 ```
 
-`alertdanger`
-
 ```html
 <div class="alert alert-danger" role="alert">...</div>
 ```
+
 
 `alertdismissible`
 
@@ -2252,6 +2271,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
   <strong>Warning!</strong> Better check yourself, you're not looking too good.
 </div>
 ```
+
 
 `alertlink`
 
@@ -2264,6 +2284,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 
 ## Progress bars
 
+
 `progress`
 
 ```html
@@ -2274,7 +2295,8 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </div>
 ```
 
-`progresssuccess`
+
+`progresssuccess`, `progressinfo`, `progresswarning`, `progressdanger`
 
 ```html
 <div class="progress">
@@ -2284,8 +2306,6 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </div>
 ```
 
-`progressinfo`
-
 ```html
 <div class="progress">
   <div class="progress-bar progress-bar-info" role="progressbar" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" style="width: 20%">
@@ -2293,8 +2313,6 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
   </div>
 </div>
 ```
-
-`progresswarning`
 
 ```html
 <div class="progress">
@@ -2304,8 +2322,6 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </div>
 ```
 
-`progressdanger`
-
 ```html
 <div class="progress">
   <div class="progress-bar progress-bar-danger" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" style="width: 80%">
@@ -2313,6 +2329,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
   </div>
 </div>
 ```
+
 
 `progressstriped`
 
@@ -2324,6 +2341,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </div>
 ```
 
+
 `progressstripedactive`
 
 ```html
@@ -2333,6 +2351,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
   </div>
 </div>
 ```
+
 
 `progressstacked`
 
@@ -2353,6 +2372,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 
 ## Media object
 
+
 `media`
 
 ```html
@@ -2369,7 +2389,8 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </div>
 ```
 
-`medialeft`
+
+`medialeft`, `mediaright`
 
 ```html
 <div class="media-left">
@@ -2378,6 +2399,34 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
   </a>
 </div>
 ```
+
+```html
+<div class="media-right">
+  <a href="#">
+    <img class="media-object" src="..." alt="...">
+  </a>
+</div>
+```
+
+
+`mediamiddle`, `mediabottom`
+
+```html
+<div class="media-left media-middle">
+  <a href="#">
+    <img class="media-object" src="..." alt="...">
+  </a>
+</div>
+```
+
+```html
+<div class="media-left media-bottom">
+  <a href="#">
+    <img class="media-object" src="..." alt="...">
+  </a>
+</div>
+```
+
 
 `mediabody`
 
@@ -2388,35 +2437,6 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </div>
 ```
 
-`mediaright`
-
-```html
-<div class="media-right">
-  <a href="#">
-    <img class="media-object" src="..." alt="...">
-  </a>
-</div>
-```
-
-`mediamiddle`
-
-```html
-<div class="media-left media-middle">
-  <a href="#">
-    <img class="media-object" src="..." alt="...">
-  </a>
-</div>
-```
-
-`mediabottom`
-
-```html
-<div class="media-left media-bottom">
-  <a href="#">
-    <img class="media-object" src="..." alt="...">
-  </a>
-</div>
-```
 
 `medialist`
 
@@ -2436,7 +2456,9 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </ul>
 ```
 
+
 ## List group
+
 
 `listgroup`
 
@@ -2450,11 +2472,13 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </ul>
 ```
 
+
 `listgroupitem`
 
 ```html
 <li class="list-group-item">Cras justo odio</li>
 ```
+
 
 `listgroupitembadge`
 
@@ -2465,11 +2489,13 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </li>
 ```
 
+
 `alistgroupitem`
 
 ```html
 <a href="#" class="list-group-item active">Cras justo odio</a>
 ```
+
 
 `listgroupitemdisabled`
 
@@ -2477,55 +2503,46 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 <a href="#" class="list-group-item disabled">Cras justo odio</a>
 ```
 
-`listgroupitemsuccess`
+
+`listgroupitemsuccess`, `listgroupiteminfo`, `listgroupitemwarning`, `listgroupitemdanger`
 
 ```html
 <li class="list-group-item list-group-item-success">Dapibus ac facilisis in</li>
 ```
 
-`listgroupiteminfo`
-
 ```html
 <li class="list-group-item list-group-item-info">Cras sit amet nibh libero</li>
 ```
-
-`listgroupitemwarning`
 
 ```html
 <li class="list-group-item list-group-item-warning">Porta ac consectetur ac</li>
 ```
 
-`listgroupitemdanger`
-
 ```html
 <li class="list-group-item list-group-item-danger">Vestibulum at eros</li>
 ```
 
-`alistgroupitemsuccess`
+
+`alistgroupitemsuccess`, `alistgroupiteminfo`, `alistgroupitemwarning`, `alistgroupitemdanger`
 
 ```html
 <a href="#" class="list-group-item list-group-item-success">Dapibus ac facilisis in</a>
 ```
 
-`alistgroupiteminfo`
-
 ```html
 <a href="#" class="list-group-item list-group-item-info">Cras sit amet nibh libero</a>
 ```
-
-`alistgroupitemwarning`
 
 ```html
 <a href="#" class="list-group-item list-group-item-warning">Porta ac consectetur ac</a>
 ```
 
-`alistgroupitemdanger`
-
 ```html
 <a href="#" class="list-group-item list-group-item-danger">Vestibulum at eros</a>
 ```
 
-`listgroupitemcontent`
+
+`listgroupitemcontent`, `alistgroupitemcontent`
 
 ```html
 <li href="#" class="list-group-item">
@@ -2533,8 +2550,6 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
   <p class="list-group-item-text">...</p>
 </li>
 ```
-
-`alistgroupitemcontent`
 
 ```html
 <a href="#" class="list-group-item active">
@@ -2557,19 +2572,19 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </div>
 ```
 
-`panelheading`
+
+`panelheading`, `panelheadingtitle`
 
 ```html
 <div class="panel-heading">Panel heading without title</div>
 ```
-
-`panelheadingtitle`
 
 ```html
 <div class="panel-heading">
   <h3 class="panel-title">Panel title</h3>
 </div>
 ```
+
 
 `panelbody`
 
@@ -2579,13 +2594,15 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </div>
 ```
 
+
 `panelfooter`
 
 ```html
 <div class="panel-footer">Panel footer</div>
 ```
 
-`paneldefault`
+
+`paneldefault`, `panelprimary`, `panelsuccess`, `panelinfo`, `panelwarning`, `paneldanger`
 
 ```html
 <div class="panel panel-default">
@@ -2595,35 +2612,26 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </div>
 ```
 
-`panelprimary`
-
 ```html
 <div class="panel panel-primary">...</div>
 ```
-
-`panelsuccess`
 
 ```html
 <div class="panel panel-success">...</div>
 ```
 
-`panelinfo`
-
 ```html
 <div class="panel panel-info">...</div>
 ```
-
-`panelwarning`
 
 ```html
 <div class="panel panel-warning">...</div>
 ```
 
-`paneldanger`
-
 ```html
 <div class="panel panel-danger">...</div>
 ```
+
 
 `paneltable`
 
@@ -2641,6 +2649,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
   </table>
 </div>
 ```
+
 
 `panellistgroup`
 
@@ -2666,6 +2675,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 
 ## Responsive embed
 
+
 `embedresponsive`
 
 ```html
@@ -2683,19 +2693,19 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 
 ## Wells
 
+
 `well`
 
 ```html
 <div class="well">...</div>
 ```
 
-`welllg`
+
+`welllg`, `wellsm`
 
 ```html
 <div class="well well-lg">...</div>
 ```
-
-`wellsm`
 
 ```html
 <div class="well well-sm">...</div>
@@ -2705,6 +2715,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 # Javascript
 
 ## Modal
+
 
 `modal`
 
@@ -2728,7 +2739,8 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </div><!-- /.modal -->
 ```
 
-`modallg`
+
+`modallg`, `modalsm`
 
 ```html
 <div class="modal fade bs-example-modal-lg" tabindex="-1" role="dialog" aria-labelledby="myLargeModalLabel" aria-hidden="true">
@@ -2739,8 +2751,6 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
   </div>
 </div>
 ```
-
-`modalsm`
 
 ```html
 <div class="modal fade bs-example-modal-sm" tabindex="-1" role="dialog" aria-labelledby="mySmallModalLabel" aria-hidden="true">
@@ -2753,7 +2763,9 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 ```
 
 
+
 ## Scrollspy
+
 
 `scrollspy`
 
@@ -2769,7 +2781,9 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </body>
 ```
 
+
 ## Tab
+
 
 `tabpanel`
 
@@ -2795,63 +2809,59 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </div>
 ```
 
+
 ## Tooltip
 
-`tooltip`
+
+`tooltip`, `atooltip`
 
 ```html
 <button type="button" class="btn btn-default" data-toggle="tooltip" title="Tooltip on left">Tooltip on left</button>
 ```
 
-`atooltip`
-
 ```html
 <a href="#" data-toggle="tooltip" title="Tooltip on left">Tooltip on left</a>
 ```
 
-`tooltiptop`
+
+`tooltiptop`, `atooltiptop`
 
 ```html
 <button type="button" class="btn btn-default" data-toggle="tooltip" data-placement="top" title="Tooltip on top">Tooltip on top</button>
 ```
 
-`atooltiptop`
-
 ```html
 <a href="#" data-toggle="tooltip" data-placement="top" title="Tooltip on top">Tooltip on top</a>
 ```
 
-`tooltipleft`
+
+`tooltipleft`, `atooltipleft`
 
 ```html
 <button type="button" class="btn btn-default" data-toggle="tooltip" data-placement="left" title="Tooltip on left">Tooltip on left</button>
 ```
 
-`atooltipleft`
-
 ```html
 <a href="#" data-toggle="tooltip" data-placement="left" title="Tooltip on left">Tooltip on left</a>
 ```
 
-`tooltipbottom`
+
+`tooltipbottom`, `atooltipbottom`
 
 ```html
 <button type="button" class="btn btn-default" data-toggle="tooltip" data-placement="bottom" title="Tooltip on bottom">Tooltip on bottom</button>
 ```
 
-`atooltipbottom`
-
 ```html
 <a href="#" data-toggle="tooltip" data-placement="bottom" title="Tooltip on bottom">Tooltip on bottom</a>
 ```
 
-`tooltipright`
+
+`tooltipright`, `atooltipright`
 
 ```html
 <button type="button" class="btn btn-default" data-toggle="tooltip" data-placement="right" title="Tooltip on right">Tooltip on right</button>
 ```
-
-`atooltipright`
 
 ```html
 <a href="#" data-toggle="tooltip" data-placement="right" title="Tooltip on right">Tooltip on right</a>
@@ -2860,19 +2870,19 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 
 ## Popover
 
-`popover`
+
+`popover`, `apopover`
 
 ```html
 <button type="button" class="btn btn-default" data-toggle="popover" title="Popover title" data-content="And here's some amazing content. It's very engaging. Right?">Click to toggle popover</button>
 ```
 
-`apopover`
-
 ```html
 <a class="btn btn-default" role="button" data-toggle="popover" title="Dismissible popover" data-content="And here's some amazing content. It's very engaging. Right?">Dismissible popover</a>
 ```
 
-`popovertop`
+
+`popovertop`, `apopovertop`
 
 ```html
 <button type="button" class="btn btn-default" data-container="body" data-toggle="popover" data-placement="top" data-content="Vivamus sagittis lacus vel augue laoreet rutrum faucibus.">
@@ -2880,13 +2890,12 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </button>
 ```
 
-`apopovertop`
-
 ```html
 <a class="btn btn-default" role="button" data-toggle="popover" data-placement="top" title="Popover on top" data-content="And here's some amazing content. It's very engaging. Right?">Popover on top</a>
 ```
 
-`popoverleft`
+
+`popoverleft`, `apopoverleft`
 
 ```html
 <button type="button" class="btn btn-default" data-container="body" data-toggle="popover" data-placement="left" data-content="Vivamus sagittis lacus vel augue laoreet rutrum faucibus.">
@@ -2894,13 +2903,12 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </button>
 ```
 
-`apopoverleft`
-
 ```html
 <a class="btn btn-default" role="button" data-toggle="popover" data-placement="left" title="Popover on left" data-content="And here's some amazing content. It's very engaging. Right?">Popover on left</a>
 ```
 
-`popoverbottom`
+
+`popoverbottom`, `apopoverbottom`
 
 ```html
 <button type="button" class="btn btn-default" data-container="body" data-toggle="popover" data-placement="bottom" data-content="Vivamus
@@ -2909,13 +2917,12 @@ sagittis lacus vel augue laoreet rutrum faucibus.">
 </button>
 ```
 
-`apopoverbottom`
-
 ```html
 <a class="btn btn-default" role="button" data-toggle="popover" data-placement="bottom" title="Popover on bottom" data-content="And here's some amazing content. It's very engaging. Right?">Popover on bottom</a>
 ```
 
-`popoverright`
+
+`popoverright`, `apopoverright`
 
 ```html
 <button type="button" class="btn btn-default" data-container="body" data-toggle="popover" data-placement="right" data-content="Vivamus sagittis lacus vel augue laoreet rutrum faucibus.">
@@ -2923,11 +2930,10 @@ sagittis lacus vel augue laoreet rutrum faucibus.">
 </button>
 ```
 
-`apopoverright`
-
 ```html
 <a class="btn btn-default" role="button" data-toggle="popover" data-placement="right" title="Popover on right" data-content="Vivamus sagittis lacus vel augue laoreet rutrum faucibus.">Popover on right</a>
 ```
+
 
 `apopoverdismissible`
 
@@ -2938,6 +2944,7 @@ sagittis lacus vel augue laoreet rutrum faucibus.">
 
 ## Button
 
+
 `btnstatetext`
 
 ```html
@@ -2946,6 +2953,7 @@ sagittis lacus vel augue laoreet rutrum faucibus.">
 </button>
 ```
 
+
 `btnsingletoggle`
 
 ```html
@@ -2953,6 +2961,7 @@ sagittis lacus vel augue laoreet rutrum faucibus.">
   Single toggle
 </button>
 ```
+
 
 `btngroupcheckbox`
 
@@ -2969,6 +2978,7 @@ sagittis lacus vel augue laoreet rutrum faucibus.">
   </label>
 </div>
 ```
+
 
 `btngroupradio`
 
@@ -2989,7 +2999,8 @@ sagittis lacus vel augue laoreet rutrum faucibus.">
 
 ## Collapse
 
-`btncollapse`
+
+`btncollapse`, `abtncollapse`
 
 ```html
 <button class="btn btn-primary" type="button" data-toggle="collapse" data-target="#collapseExample" aria-expanded="false" aria-controls="collapseExample">
@@ -3002,8 +3013,6 @@ sagittis lacus vel augue laoreet rutrum faucibus.">
 </div>
 ```
 
-`abtncollapse`
-
 ```html
 <a class="btn btn-primary" data-toggle="collapse" href="#collapseExample" aria-expanded="false" aria-controls="collapseExample">
   Link with href
@@ -3014,6 +3023,7 @@ sagittis lacus vel augue laoreet rutrum faucibus.">
   </div>
 </div>
 ```
+
 
 `accordian`
 
@@ -3067,6 +3077,7 @@ sagittis lacus vel augue laoreet rutrum faucibus.">
 
 ## Carousel
 
+
 `carousel`
 
 ```html
@@ -3109,6 +3120,7 @@ sagittis lacus vel augue laoreet rutrum faucibus.">
 
 
 ## Affix
+
 
 `affix`
 
