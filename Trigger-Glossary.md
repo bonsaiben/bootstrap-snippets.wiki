@@ -1135,158 +1135,128 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 ```
 
 
-`btndefault`
+`btndefault`, `btnprimary`, `btnsuccess`, `btninfo`, `btnwarning`, `btndanger`
 
 ```html
 <button type="button" class="btn btn-default">Default</button>
 ```
 
-`abtndefault`
-
-```html
-<a href="#" class="btn btn-default" role="button">Default</a>
-```
-
-`btnprimary`
-
 ```html
 <button type="button" class="btn btn-primary">Primary</button>
 ```
-
-`abtnprimary`
-
-```html
-<a href="#" class="btn btn-primary" role="button">Primary</a>
-```
-
-`btnsuccess`
 
 ```html
 <button type="button" class="btn btn-success">Success</button>
 ```
 
-`abtnsuccess`
-
-```html
-<a href="#" class="btn btn-success" role="button">Success</a>
-```
-
-`btninfo`
-
 ```html
 <button type="button" class="btn btn-info">Info</button>
 ```
-
-`abtninfo`
-
-```html
-<a href="#" class="btn btn-info" role="button">Info</a>
-```
-
-`btnwarning`
 
 ```html
 <button type="button" class="btn btn-warning">Warning</button>
 ```
 
-`abtnwarning`
+```html
+<button type="button" class="btn btn-danger">Danger</button>
+```
+
+
+`abtndefault`, `abtnprimary`, `abtnsuccess`, `abtninfo`, `abtnwarning`, `abtndanger`
+
+```html
+<a href="#" class="btn btn-default" role="button">Default</a>
+```
+
+```html
+<a href="#" class="btn btn-primary" role="button">Primary</a>
+```
+
+```html
+<a href="#" class="btn btn-success" role="button">Success</a>
+```
+
+```html
+<a href="#" class="btn btn-info" role="button">Info</a>
+```
 
 ```html
 <a href="#" class="btn btn-warning" role="button">Warning</a>
 ```
 
-`btndanger`
-
-```html
-<button type="button" class="btn btn-danger">Danger</button>
-```
-
-`abtndanger`
-
 ```html
 <a href="#" class="btn btn-danger" role="button">Danger</a>
 ```
 
-`btnlink`
+
+`btnlink`, `abtnlink`
 
 ```html
 <button type="button" class="btn btn-link">Link</button>
 ```
-
-`abtnlink`
 
 ```html
 <a href="#" class="btn btn-link" role="button">Link</a>
 ```
 
 
-`btnlg`
+`btnlg`, `btnsm`, `btnxs`
 
 ```html
 <button type="button" class="btn btn-default btn-lg">Large button</button>
 ```
 
-`abtnlg`
-
-```html
-<a href="#" class="btn btn-default btn-lg" role="button">Large button</a>
-```
-
-`btnsm`
-
 ```html
 <button type="button" class="btn btn-default btn-sm">Small button</button>
 ```
-
-`abtnsm`
-
-```html
-<a href="#" class="btn btn-default btn-sm" role="button">Small button</a>
-```
-
-`btnxs`
 
 ```html
 <button type="button" class="btn btn-default btn-xs">Extra small button</button>
 ```
 
-`abtnxs`
+
+`abtnlg`, `abtnsm`, `abtnxs`
+
+```html
+<a href="#" class="btn btn-default btn-lg" role="button">Large button</a>
+```
+
+```html
+<a href="#" class="btn btn-default btn-sm" role="button">Small button</a>
+```
 
 ```html
 <a href="#" class="btn btn-default btn-xs" role="button">Extra small button</a>
 ```
 
-`btnblock`
+
+`btnblock`, `abtnblock`
 
 ```html
 <button type="button" class="btn btn-default btn-block">Block level button</button>
 ```
 
-`abtnblock`
-
 ```html
 <a href="#" class="btn btn-default btn-block" role="button">Block level button</a>
 ```
 
-`btnactive`
+
+`btnactive`, `abtnactive`
 
 ```html
 <button type="button" class="btn btn-default active">Button</button>
 ```
 
-`abtnactive`
-
 ```html
 <a href="#" class="btn btn-default active" role="button">Link</a>
 ```
 
-`btndisabled`
+
+`btndisabled`, `abtndisabled`
 
 ```html
 <button type="button" class="btn btn-default" disabled="disabled">Button</button>
 ```
-
-`abtndisabled`
 
 ```html
 <a href="#" class="btn btn-default disabled" role="button">Link</a>
@@ -1295,25 +1265,23 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 
 ## Images
 
+
 `imgresponsive`
 
 ```html
 <img src="..." class="img-responsive" alt="Responsive image">
 ```
 
-`imgrounded`
+
+`imgrounded`, `imgcircle`, `imgthumbnail`
 
 ```html
 <img src="..." alt="..." class="img-rounded">
 ```
 
-`imgcircle`
-
 ```html
 <img src="..." alt="..." class="img-circle">
 ```
-
-`imgthumbnail`
 
 ```html
 <img src="..." alt="..." class="img-thumbnail">
@@ -1322,78 +1290,66 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 
 ## Helper classes
 
+
 `textmuted`
 
 ```html
 <p class="text-muted">...</p>
 ```
 
-`textprimary`
+
+`textprimary`, `textsuccess`, `textinfo`, `textwarning`, `textdanger`
 
 ```html
 <p class="text-primary">...</p>
 ```
 
-`textsuccess`
-
 ```html
 <p class="text-success">...</p>
 ```
-
-`textinfo`
 
 ```html
 <p class="text-info">...</p>
 ```
 
-`textwarning`
-
 ```html
 <p class="text-warning">...</p>
 ```
-
-`textdanger`
 
 ```html
 <p class="text-danger">...</p>
 ```
 
 
-`bgprimary`
+`bgprimary`, `bgsuccess`, `bginfo`, `bgwarning`, `bgdanger`
 
 ```html
 <p class="bg-primary">...</p>
 ```
 
-`bgsuccess`
-
 ```html
 <p class="bg-success">...</p>
 ```
-
-`bginfo`
 
 ```html
 <p class="bg-info">...</p>
 ```
 
-`bgwarning`
-
 ```html
 <p class="bg-warning">...</p>
 ```
 
-`bgdanger`
-
 ```html
 <p class="bg-danger">...</p>
 ```
+
 
 `close`
 
 ```html
 <button type="button" class="close" aria-label="Close"><span aria-hidden="true">&times;</span></button>
 ```
+
 
 `caret`
 
@@ -1402,23 +1358,23 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 ```
 
 
-`pullleft`
+`pullleft`, `pullright`
 
 ```html
 <div class="pull-left">...</div>
 ```
 
-`pullright`
-
 ```html
 <div class="pull-right">...</div>
 ```
+
 
 `centerblock`
 
 ```html
 <div class="center-block">...</div>
 ```
+
 
 `clearfix`
 
@@ -1427,29 +1383,27 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 ```
 
 
-`show`
+`show`, `hidden`, `invisible`
 
 ```html
 <div class="show">...</div>
 ```
 
-`hidden`
-
 ```html
 <div class="hidden">...</div>
 ```
 
-`invisible`
-
 ```html
 <div class="invisible">...</div>
 ```
+
 
 `sronlyfocusable`
 
 ```html
 <a class="sr-only sr-only-focusable" href="#content">Skip to main content</a>
 ```
+
 
 `texthide`
 
@@ -1458,119 +1412,99 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 ```
 
 
-`hiddenxs`
+`hiddenxs`, `hiddensm`, `hiddenmd`, `hiddenlg`
 
 ```html
 <div class="hidden-xs"></div>
 ```
 
-`hiddensm`
-
 ```html
 <div class="hidden-sm"></div>
 ```
-
-`hiddenmd`
 
 ```html
 <div class="hidden-md"></div>
 ```
 
-`hiddenlg`
-
 ```html
 <div class="hidden-lg"></div>
 ```
 
-`visiblexsblock`
+
+`visiblexsblock`, `visiblexsinline`, `visiblexsinlineblock`
 
 ```html
 <div class="visible-xs-block"></div>
 ```
 
-`visiblexsinline`
-
 ```html
 <div class="visible-xs-inline"></div>
 ```
-
-`visiblexsinlineblock`
 
 ```html
 <div class="visible-xs-inline-block"></div>
 ```
 
-`visiblesmblock`
+
+`visiblesmblock`, `visiblesminline`, `visiblesminlineblock`
 
 ```html
 <div class="visible-sm-block"></div>
 ```
 
-`visiblesminline`
-
 ```html
 <div class="visible-sm-inline"></div>
 ```
-
-`visiblesminlineblock`
 
 ```html
 <div class="visible-sm-inline-block"></div>
 ```
 
-`visiblemdblock`
+
+`visiblemdblock`, `visiblemdinline`, `visiblemdinlineblock`
 
 ```html
 <div class="visible-md-block"></div>
 ```
 
-`visiblemdinline`
-
 ```html
 <div class="visible-md-inline"></div>
 ```
-
-`visiblemdinlineblock`
 
 ```html
 <div class="visible-md-inline-block"></div>
 ```
 
-`visiblelgblock`
+
+`visiblelgblock`, `visiblelginline`, `visiblelginlineblock`
 
 ```html
 <div class="visible-lg-block"></div>
 ```
 
-`visiblelginline`
-
 ```html
 <div class="visible-lg-inline"></div>
 ```
-
-`visiblelginlineblock`
 
 ```html
 <div class="visible-lg-inline-block"></div>
 ```
 
-`visibleprintblock`
+
+`visibleprintblock`, `visibleprintinline`, `visibleprintinlineblock`
 
 ```html
 <div class="visible-print-block"></div>
 ```
 
-`visibleprintinline`
-
 ```html
 <div class="visible-print-inline"></div>
 ```
 
-`visibleprintinlineblock`
-
 ```html
 <div class="visible-print-inline-block"></div>
 ```
+
 
 `hiddenprint`
 
