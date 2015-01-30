@@ -157,7 +157,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </div>
 ```
 
-`colxs`
+`colxs`, `colsm`, `colmd`, `collg`
 
 ```html
 <div class="col-xs-...">
@@ -165,15 +165,11 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </div>
 ```
 
-`colsm`
-
 ```html
 <div class="col-sm-...">
   ...
 </div>
 ```
-
-`colmd`
 
 ```html
 <div class="col-md-...">
@@ -181,15 +177,13 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </div>
 ```
 
-`collg`
-
 ```html
 <div class="col-lg-...">
   ...
 </div>
 ```
 
-`colxsoffset`
+`colxsoffset`, `colsmoffset`, `colmdoffset`, `collgoffset`
 
 ```html
 <div class="col-xs-offset-...">
@@ -197,15 +191,11 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </div>
 ```
 
-`colsmoffset`
-
 ```html
 <div class="col-sm-offset-...">
   ...
 </div>
 ```
-
-`colmdoffset`
 
 ```html
 <div class="col-md-offset-...">
@@ -213,15 +203,13 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </div>
 ```
 
-`collgoffset`
-
 ```html
 <div class="col-lg-offset-...">
   ...
 </div>
 ```
 
-`colxspush`
+`colxspush`, `colsmpush`, `colmdpush`, `collgpush`
 
 ```html
 <div class="col-xs-push-...">
@@ -229,15 +217,11 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </div>
 ```
 
-`colsmpush`
-
 ```html
 <div class="col-sm-push-...">
   ...
 </div>
 ```
-
-`colmdpush`
 
 ```html
 <div class="col-md-push-...">
@@ -245,15 +229,13 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </div>
 ```
 
-`collgpush`
-
 ```html
 <div class="col-lg-push-...">
   ...
 </div>
 ```
 
-`colxspull`
+`colxspull`, `colsmpull`, `colmdpull`, `collgpull`
 
 ```html
 <div class="col-xs-pull-...">
@@ -261,23 +243,17 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 </div>
 ```
 
-`colsmpull`
-
 ```html
 <div class="col-sm-pull-...">
   ...
 </div>
 ```
 
-`colmdpull`
-
 ```html
 <div class="col-md-pull-...">
   ...
 </div>
 ```
-
-`collgpull`
 
 ```html
 <div class="col-lg-pull-...">
@@ -3199,4 +3175,3 @@ sagittis lacus vel augue laoreet rutrum faucibus.">
   ...
 </div>
 ```
-
