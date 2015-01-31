@@ -175,25 +175,25 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 `colxs`, `colsm`, `colmd`, `collg`
 
 ```html
-<div class="col-xs-...">
+<div class="col-xs-1">
   ...
 </div>
 ```
 
 ```html
-<div class="col-sm-...">
+<div class="col-sm-1">
   ...
 </div>
 ```
 
 ```html
-<div class="col-md-...">
+<div class="col-md-1">
   ...
 </div>
 ```
 
 ```html
-<div class="col-lg-...">
+<div class="col-lg-1">
   ...
 </div>
 ```
@@ -202,25 +202,25 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 `colxsoffset`, `colsmoffset`, `colmdoffset`, `collgoffset`
 
 ```html
-<div class="col-xs-offset-...">
+<div class="col-xs-offset-1">
   ...
 </div>
 ```
 
 ```html
-<div class="col-sm-offset-...">
+<div class="col-sm-offset-1">
   ...
 </div>
 ```
 
 ```html
-<div class="col-md-offset-...">
+<div class="col-md-offset-1">
   ...
 </div>
 ```
 
 ```html
-<div class="col-lg-offset-...">
+<div class="col-lg-offset-1">
   ...
 </div>
 ```
@@ -229,25 +229,25 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 `colxspush`, `colsmpush`, `colmdpush`, `collgpush`
 
 ```html
-<div class="col-xs-push-...">
+<div class="col-xs-push-1">
   ...
 </div>
 ```
 
 ```html
-<div class="col-sm-push-...">
+<div class="col-sm-push-1">
   ...
 </div>
 ```
 
 ```html
-<div class="col-md-push-...">
+<div class="col-md-push-1">
   ...
 </div>
 ```
 
 ```html
-<div class="col-lg-push-...">
+<div class="col-lg-push-1">
   ...
 </div>
 ```
@@ -256,25 +256,25 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 `colxspull`, `colsmpull`, `colmdpull`, `collgpull`
 
 ```html
-<div class="col-xs-pull-...">
+<div class="col-xs-pull-1">
   ...
 </div>
 ```
 
 ```html
-<div class="col-sm-pull-...">
+<div class="col-sm-pull-1">
   ...
 </div>
 ```
 
 ```html
-<div class="col-md-pull-...">
+<div class="col-md-pull-1">
   ...
 </div>
 ```
 
 ```html
-<div class="col-lg-pull-...">
+<div class="col-lg-pull-1">
   ...
 </div>
 ```
@@ -286,54 +286,54 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 `h1`, `h2`, `h3`, `h4`, `h5`, `h6`
 
 ```html
-<h1>...</h1>
+<h1>Bootstrap heading</h1>
 ```
 
 ```html
-<h2>...</h2>
+<h2>Bootstrap heading</h2>
 ```
 
 ```html
-<h3>...</h3>
+<h3>Bootstrap heading</h3>
 ```
 
 ```html
-<h4>...</h4>
+<h4>Bootstrap heading</h4>
 ```
 
 ```html
-<h5>...</h5>
+<h5>Bootstrap heading</h5>
 ```
 
 ```html
-<h6>...</h6>
+<h6>Bootstrap heading</h6>
 ```
 
 
 `h1small`, `h2small`, `h3small`, `h4small`, `h5small`, `h6small`
 
 ```html
-<h1>... <small>...</small></h1>
+<h1>Bootstrap heading <small>Secondary text</small></h1>
 ```
 
 ```html
-<h2>... <small>...</small></h2>
+<h2>Bootstrap heading <small>Secondary text</small></h2>
 ```
 
 ```html
-<h3>... <small>...</small></h3>
+<h3>Bootstrap heading <small>Secondary text</small></h3>
 ```
 
 ```html
-<h4>... <small>...</small></h4>
+<h4>Bootstrap heading <small>Secondary text</small></h4>
 ```
 
 ```html
-<h5>... <small>...</small></h5>
+<h5>Bootstrap heading <small>Secondary text</small></h5>
 ```
 
 ```html
-<h6>... <small>...</small></h6>
+<h6>Bootstrap heading <small>Secondary text</small></h6>
 ```
 
 
@@ -354,114 +354,114 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 `mark`
 
 ```html
-<mark>...</mark>
+<mark>hightlight</mark>
 ```
 
 
 `del`
 
 ```html
-<del>...</del>
+<del>This line of text is meant to be treated as deleted text.</del>
 ```
 
 
 `s`
 
 ```html
-<s>...</s>
+<s>This line of text is meant to be treated as no longer accurate.</s>
 ```
 
 
 `ins`
 
 ```html
-<ins>...</ins>
+<ins>This line of text is meant to be treated as an addition to the document.</ins>
 ```
 
 
 `u`
 
 ```html
-<u>...</u>
+<u>This line of text will render as underlined</u>
 ```
 
 
 `small`
 
 ```html
-<small>...</small>
+<small>This line of text is meant to be treated as fine print.</small>
 ```
 
 
 `strong`
 
 ```html
-<strong>...</strong>
+<strong>bold text</strong>
 ```
 
 
 `em`
 
 ```html
-<em>...</em>
+<em>italicized text</em>
 ```
 
 
 `textleft`, `textcenter`, `textright`
 
 ```html
-<p class="text-left">...</p>
+<p class="text-left">Left aligned text.</p>
 ```
 
 ```html
-<p class="text-center">...</p>
+<p class="text-center">Center aligned text.</p>
 ```
 
 ```html
-<p class="text-right">...</p>
+<p class="text-right">Right aligned text.</p>
 ```
 
 
 `textjustify`
 
 ```html
-<p class="text-justify">...</p>
+<p class="text-justify">Justified text.</p>
 ```
 
 
 `textnowrap`
 
 ```html
-<p class="text-nowrap">...</p>
+<p class="text-nowrap">No wrap text.</p>
 ```
 
 
 `textlowercase`, `textuppercase`, `textcapitalize`
 
 ```html
-<p class="text-lowercase">...</p>
+<p class="text-lowercase">Lowercased text.</p>
 ```
 
 ```html
-<p class="text-uppercase">...</p>
+<p class="text-uppercase">Uppercased text.</p>
 ```
 
 ```html
-<p class="text-capitalize">...</p>
+<p class="text-capitalize">Capitalized text.</p>
 ```
 
 
 `abbr`
 
 ```html
-<abbr title="...">...</abbr>
+<abbr title="attribute">attr</abbr>
 ```
 
 
 `initialism`
 
 ```html
-<abbr title="..." class="initialism">...</abbr>
+<abbr title="HyperText Markup Language" class="initialism">HTML</abbr>
 ```
 
 
@@ -486,7 +486,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 
 ```html
 <blockquote>
-  <p>...</p>
+  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante.</p>
 </blockquote>
 ```
 
@@ -495,8 +495,8 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 
 ```html
 <blockquote>
-  <p>...</p>
-  <footer>... <cite title="...">...</cite></footer>
+  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante.</p>
+  <footer>Someone famous in <cite title="Source Title">Source Title</cite></footer>
 </blockquote>
 ```
 
@@ -572,35 +572,35 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 `code`
 
 ```html
-<code>...</code>
+<code>&lt;section&gt;</code>
 ```
 
 
 `kbd`
 
 ```html
-<kbd>...</kbd>
+<kbd>cd</kbd>
 ```
 
 
 `pre`
 
 ```html
-<pre>...</pre>
+<pre>&lt;p&gt;Sample text here...&lt;/p&gt;</pre>
 ```
 
 
 `var`
 
 ```html
-<var>...</var>
+<var>x</var>
 ```
 
 
 `samp`
 
 ```html
-<samp>...</samp>
+<samp>This text is meant to be treated as sample output from a computer program.</samp>
 ```
 
 
@@ -1521,7 +1521,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 `glyphicon`
 
 ```html
-<span class="glyphicon glyphicon-..." aria-hidden="true"></span>
+<span class="glyphicon glyphicon-heart" aria-hidden="true"></span>
 ```
 
 
