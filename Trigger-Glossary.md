@@ -1801,17 +1801,6 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 ```
 
 
-`inputgroupbtndropdownsplit`
-
-```html
-<div class="input-group">
-  <input type="text" class="form-control" aria-label="...">
-  <div class="input-group-btn">
-    <!-- Button and dropdown menu -->
-  </div>
-</div>
-```
-
 
 ## Navs
 
