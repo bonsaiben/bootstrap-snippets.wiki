@@ -2534,7 +2534,7 @@ Here is a glossary of triggers corresponding to the [Bootstrap documentation](ht
 `listgroupitemcontent`, `alistgroupitemcontent`
 
 ```html
-<li href="#" class="list-group-item">
+<li class="list-group-item">
   <h4 class="list-group-item-heading">List group item heading</h4>
   <p class="list-group-item-text">...</p>
 </li>
